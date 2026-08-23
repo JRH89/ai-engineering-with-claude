@@ -73,7 +73,7 @@ This course maps to **two** repositories:
 
 The six Udacity repositories above are cloned locally alongside these course folders, but they
 are **deliberately excluded from this repository**. [`.gitignore`](.gitignore) uses a whitelist
-model — everything is ignored except the four materials files and this README — which keeps the
+model — everything is ignored except the four materials files, each course's `Videos/` archives, and this README — which keeps the
 nested course repos, a Python `.venv`, and the reference PDFs out of version control.
 
 Clone any of them directly from the links above rather than expecting them in this tree.
