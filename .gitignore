@@ -1,0 +1,23 @@
+# Whitelist model: ignore everything at the top level, then re-include
+# only the four course folders and the one materials file inside each.
+# This keeps the nested course git repos, the python .venv, the PDFs
+# and .claude/ out of this repository.
+
+/*
+!.gitignore
+
+!Agent Evaluation and Observability with Claude/
+Agent Evaluation and Observability with Claude/*
+!Agent Evaluation and Observability with Claude/Agent_Evaluation_and_Observability_Complete_Materials.md
+
+!Bounded Autonomy and Guardrails with Claude and Claude Code/
+Bounded Autonomy and Guardrails with Claude and Claude Code/*
+!Bounded Autonomy and Guardrails with Claude and Claude Code/Bounded_Autonomy_and_Guardrails_Complete_Materials.md
+
+!Harness Engineering with Claude and Claude Code/
+Harness Engineering with Claude and Claude Code/*
+!Harness Engineering with Claude and Claude Code/Harness_Engineering_Complete_Materials.md
+
+!MCP In Action/
+MCP In Action/*
+!MCP In Action/MCP_In_Action_Complete_Materials.md
