@@ -1,0 +1,113 @@
+:root {
+  color-scheme: light;
+  --page-bg: #f5f6f8;
+  --surface: #ffffff;
+  --text: #20242b;
+  --muted: #667085;
+  --border: #dfe3e8;
+  --link: #175cd3;
+  --link-hover: #1849a9;
+  --code-bg: #f2f4f7;
+  --code-border: #d0d5dd;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: var(--text);
+  background-color: var(--page-bg);
+  --page-bg: #0d1117;
+  --surface: #161b22;
+  --text: #e6edf3;
+  --muted: #a0aab8;
+  --border: #303a46;
+  --link: #8ab4f8;
+  --link-hover: #b6d2ff;
+  --code-bg: #222a35;
+  --code-border: #414d5b;
+}
+
+body {
+  color: var(--text);
+  background-color: var(--page-bg);
+}
+
+.theme-toggle {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--surface);
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  border-color: var(--link);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .layout {
+  color: var(--text);
+  background-color: var(--page-bg);
+}
+
+:root[data-theme="dark"] nav,
+:root[data-theme="dark"] body > main,
+:root[data-theme="dark"] .layout > nav,
+:root[data-theme="dark"] article.course {
+  color: var(--text);
+  background-color: var(--surface);
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] nav a {
+  color: var(--link);
+}
+
+:root[data-theme="dark"] nav a:hover,
+:root[data-theme="dark"] nav a:focus {
+  color: var(--link-hover);
+  background: #253244;
+}
+
+:root[data-theme="dark"] .page-intro,
+:root[data-theme="dark"] nav .hint,
+:root[data-theme="dark"] .toolbar,
+:root[data-theme="dark"] blockquote {
+  color: var(--muted);
+}
+
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] .toolbar,
+:root[data-theme="dark"] .source-link {
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] pre,
+:root[data-theme="dark"] code,
+:root[data-theme="dark"] :not(pre) > code {
+  color: var(--text);
+  background-color: var(--code-bg);
+}
+
+:root[data-theme="dark"] th,
+:root[data-theme="dark"] td {
+  border-color: var(--code-border);
+}
+
+:root[data-theme="dark"] th {
+  background-color: var(--code-bg);
+}

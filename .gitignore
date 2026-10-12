@@ -1,30 +1,62 @@
-# Whitelist model: ignore everything at the top level, then re-include
-# only the four course folders and the one materials file inside each.
-# This keeps the nested course git repos, the python .venv, the PDFs
-# and .claude/ out of this repository.
-
+# Keep the workspace repository focused on the study guides and course materials.
 /*
-!.gitignore
-!README.md
+!/.gitignore
+!/README.md
+!/START_MARKDOWN_READER.md
+!/COURSE_PLANS.md
+!/course-plans/
+/course-plans/*
+!/course-plans/render_preview.py
+!/course-plans/preview.html
+!/course-plans/serve_workspace.py
+!/course-plans/theme.css
+!/course-plans/theme.js
+!/courses/
+/courses/*
 
-!Agent Evaluation and Observability with Claude/
-Agent Evaluation and Observability with Claude/*
-!Agent Evaluation and Observability with Claude/Agent_Evaluation_and_Observability_Complete_Materials.md
+# Include the four courses in syllabus order.
+!/courses/01-harness-engineering/
+/courses/01-harness-engineering/*
+!/courses/01-harness-engineering/01-harness-engineering.md
+!/courses/01-harness-engineering/materials/
+/courses/01-harness-engineering/materials/*
+!/courses/01-harness-engineering/materials/*.md
+!/courses/01-harness-engineering/videos/
+/courses/01-harness-engineering/videos/*
+!/courses/01-harness-engineering/videos/*.zip
 
-!Bounded Autonomy and Guardrails with Claude and Claude Code/
-Bounded Autonomy and Guardrails with Claude and Claude Code/*
-!Bounded Autonomy and Guardrails with Claude and Claude Code/Bounded_Autonomy_and_Guardrails_Complete_Materials.md
+!/courses/02-mcp-in-action/
+/courses/02-mcp-in-action/*
+!/courses/02-mcp-in-action/02-mcp-in-action.md
+!/courses/02-mcp-in-action/materials/
+/courses/02-mcp-in-action/materials/*
+!/courses/02-mcp-in-action/materials/*.md
+!/courses/02-mcp-in-action/videos/
+/courses/02-mcp-in-action/videos/*
+!/courses/02-mcp-in-action/videos/*.zip
 
-!Harness Engineering with Claude and Claude Code/
-Harness Engineering with Claude and Claude Code/*
-!Harness Engineering with Claude and Claude Code/Harness_Engineering_Complete_Materials.md
+!/courses/03-agent-evaluation-and-observability/
+/courses/03-agent-evaluation-and-observability/*
+!/courses/03-agent-evaluation-and-observability/03-agent-evaluation-and-observability.md
+!/courses/03-agent-evaluation-and-observability/materials/
+/courses/03-agent-evaluation-and-observability/materials/*
+!/courses/03-agent-evaluation-and-observability/materials/*.md
+!/courses/03-agent-evaluation-and-observability/videos/
+/courses/03-agent-evaluation-and-observability/videos/*
+!/courses/03-agent-evaluation-and-observability/videos/*.zip
 
-!MCP In Action/
-MCP In Action/*
-!MCP In Action/MCP_In_Action_Complete_Materials.md
+!/courses/04-bounded-autonomy-and-guardrails/
+/courses/04-bounded-autonomy-and-guardrails/*
+!/courses/04-bounded-autonomy-and-guardrails/04-bounded-autonomy-and-guardrails.md
+!/courses/04-bounded-autonomy-and-guardrails/materials/
+/courses/04-bounded-autonomy-and-guardrails/materials/*
+!/courses/04-bounded-autonomy-and-guardrails/materials/*.md
+!/courses/04-bounded-autonomy-and-guardrails/videos/
+/courses/04-bounded-autonomy-and-guardrails/videos/*
+!/courses/04-bounded-autonomy-and-guardrails/videos/*.zip
 
-# Course video archives (zipped lesson videos), one folder per course.
-!Agent Evaluation and Observability with Claude/Videos/
-!Bounded Autonomy and Guardrails with Claude and Claude Code/Videos/
-!Harness Engineering with Claude and Claude Code/Videos/
-!MCP In Action/Videos/
+# Source snapshots are explicitly added to web-ui; local clone metadata and secrets stay local.
+**/repositories/
+**/.env
+**/.env.*
+**/.venv/
