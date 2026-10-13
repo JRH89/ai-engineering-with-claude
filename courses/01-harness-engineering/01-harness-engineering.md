@@ -15,24 +15,26 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 
 ## Lessons
 
-### Lesson 1 — Introduction to Harness Engineering with Claude and Claude Code
+> **Numbering:** Plan lessons start at 0; linked course materials retain the syllabus labels such as `LESSON 1`.
+
+### Lesson 0 — Introduction to Harness Engineering with Claude and Claude Code
 
 - **Focus:** Set up the workspace, API access, and Claude Code; preview the course's harness engineering work.
 - **Materials:** [Open the course document and find LESSON 1](materials/Harness_Engineering_Complete_Materials.md).
 - **Do:** Follow the workspace instructions. Confirm where the code and course credentials live and complete the warm-up exercise if available.
-- **Code:** [Classroom repo](repositories/cd14715).
+- **Code:** [Warm-up exercise](repositories/cd14715/lesson-00-warm-up).
 - **Finish when:** You can open the workspace, identify the relevant tools and resources, and run the warm-up.
 
-### Lesson 2 — Introduction to Claude 4 Model Architecture
+### Lesson 1 — Introduction to Claude 4 Model Architecture
 
 - **Focus:** Compare Haiku, Sonnet, and Opus across capability, speed, and cost.
 - **Materials:** [Open the course document and find LESSON 2](materials/Harness_Engineering_Complete_Materials.md).
 - **Video:** [Download lesson videos (.zip)](videos/Introduction_to_Claude_4_Model_Architecture%2520Videos.zip).
 - **Do:** Make a short model comparison and note which tier fits a simple, moderate, and difficult task.
-- **Code:** [Model selection lesson](repositories/cd14715/lesson-01-model-selection).
+- **Code:** This model-family overview has no separate local coding exercise; use the course materials and video above.
 - **Finish when:** Your notes describe the tradeoffs and justify a model choice by task needs.
 
-### Lesson 3 — Select Claude 4 Models with Claude API
+### Lesson 2 — Select Claude 4 Models with Claude API
 
 - **Focus:** Select a model through the API, balancing task complexity with response quality, speed, and cost.
 - **Materials:** [Open the course document and find LESSON 3](materials/Harness_Engineering_Complete_Materials.md).
@@ -41,7 +43,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Model selection lesson](repositories/cd14715/lesson-01-model-selection).
 - **Finish when:** The example runs and you can explain why the selected model fits the task.
 
-### Lesson 4 — Introduction to Agentic System Design
+### Lesson 3 — Introduction to Agentic System Design
 
 - **Focus:** Understand the perception, reasoning, and action loop and the main parts of an agentic system.
 - **Materials:** [Open the course document and find LESSON 4](materials/Harness_Engineering_Complete_Materials.md).
@@ -50,7 +52,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Agentic architecture lesson](repositories/cd14715/lesson-03-agentic-architecture).
 - **Finish when:** Your sketch makes clear how the agent perceives, decides, acts, and stops.
 
-### Lesson 5 — Design Agent Architectures
+### Lesson 4 — Design Agent Architectures
 
 - **Focus:** Design architectures for complex work; understand specialization, coordination, scale, and resilience.
 - **Materials:** [Open the course document and find LESSON 5](materials/Harness_Engineering_Complete_Materials.md).
@@ -59,7 +61,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Agentic architecture lesson](repositories/cd14715/lesson-03-agentic-architecture).
 - **Finish when:** The chosen architecture has clear responsibilities and a reasoned fit for the task.
 
-### Lesson 6 — Introduction to Claude Agent SDK
+### Lesson 5 — Introduction to Claude Agent SDK
 
 - **Focus:** Learn how the SDK configures an agent's goal, tools, permissions, and workflow.
 - **Materials:** [Open the course document and find LESSON 6](materials/Harness_Engineering_Complete_Materials.md).
@@ -68,7 +70,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Agent SDK lesson](repositories/cd14715/lesson-05-agent-sdk).
 - **Finish when:** You can locate where prompts, tools, permissions, and results are configured.
 
-### Lesson 7 — Building Production Agents with Claude Agent SDK
+### Lesson 6 — Building Production Agents with Claude Agent SDK
 
 - **Focus:** Build agents that read, process, and write files with clear instructions and structured results.
 - **Materials:** [Open the course document and find LESSON 7](materials/Harness_Engineering_Complete_Materials.md).
@@ -77,7 +79,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Agent SDK lesson](repositories/cd14715/lesson-05-agent-sdk) · [Custom tools lesson](repositories/cd14715/lesson-06-custom-tools).
 - **Finish when:** The documented workflow runs and its tool access and output are understandable.
 
-### Lesson 8 — Build a Claims Intake Agent with a stop_reason-Driven Loop
+### Lesson 7 — Build a Claims Intake Agent with a stop_reason-Driven Loop
 
 - **Focus:** Build a claims agent over three cumulative exercises, dispatching on `stop_reason` to continue tool use, finish, or handle an unexpected state.
 - **Materials:** [Open the course document and find LESSON 8](materials/Harness_Engineering_Complete_Materials.md).
@@ -86,7 +88,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Claims Intake exercises](repositories/cd15315/Build%20a%20Claims%20Intake%20Agent%20with%20a%20stop_reason-Driven%20Loop).
 - **Finish when:** The final scoped checks pass and you can explain how each stop reason affects control flow.
 
-### Lesson 9 — Engineer a Long-Conversation Context Strategy for a Retail Support Copilot
+### Lesson 8 — Engineer a Long-Conversation Context Strategy for a Retail Support Copilot
 
 - **Focus:** Prune verbose tool output, preserve case facts, compress resolved conversation under a token budget, and assemble useful context.
 - **Materials:** [Open the course document and find LESSON 9](materials/Harness_Engineering_Complete_Materials.md).
@@ -95,7 +97,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Retail Support Copilot exercises](repositories/cd15315/Engineer%20a%20Long-Conversation%20Context%20Strategy%20for%20a%20Retail%20Support%20Copilot).
 - **Finish when:** Context stays within budget and important case facts survive compression.
 
-### Lesson 10 — Introduction to Claude Code
+### Lesson 9 — Introduction to Claude Code
 
 - **Focus:** Use Claude Code to inspect a project, write code, work with delegated tasks, and apply project context.
 - **Materials:** [Open the course document and find LESSON 10](materials/Harness_Engineering_Complete_Materials.md).
@@ -104,7 +106,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Claude Code configuration lesson](repositories/cd14715/lesson-04-claude-code-config).
 - **Finish when:** You can start Claude Code in the intended project and explain how it receives project context.
 
-### Lesson 11 — Configure Claude Code
+### Lesson 10 — Configure Claude Code
 
 - **Focus:** Configure Claude Code with modular agents and reusable skills for delegation and domain workflows.
 - **Materials:** [Open the course document and find LESSON 11](materials/Harness_Engineering_Complete_Materials.md).
@@ -113,7 +115,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Claude Code configuration lesson](repositories/cd14715/lesson-04-claude-code-config).
 - **Finish when:** Your notes distinguish persistent project guidance from task-specific behavior.
 
-### Lesson 12 — Introduction to Claude Skills
+### Lesson 11 — Introduction to Claude Skills
 
 - **Focus:** Understand skills as reusable instructions that agents discover and apply when relevant.
 - **Materials:** [Open the course document and find LESSON 12](materials/Harness_Engineering_Complete_Materials.md).
@@ -122,7 +124,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Claude Skills lesson](repositories/cd14715/lesson-08-claude-skills).
 - **Finish when:** You can explain what expertise belongs in a skill and when it should activate.
 
-### Lesson 13 — Create Claude Skills
+### Lesson 12 — Create Claude Skills
 
 - **Focus:** Create and combine reusable skills, including workflows with structured, type-safe outputs.
 - **Materials:** [Open the course document and find LESSON 13](materials/Harness_Engineering_Complete_Materials.md).
@@ -131,7 +133,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Claude Skills lesson](repositories/cd14715/lesson-08-claude-skills).
 - **Finish when:** The skill is discoverable, scoped to its purpose, and behaves consistently on repeat use.
 
-### Lesson 14 — Configure Claude Code for a Multi-Surface Monorepo Team
+### Lesson 13 — Configure Claude Code for a Multi-Surface Monorepo Team
 
 - **Focus:** Build modular instructions, path-scoped rules, a read-only review command, a forked deploy-check skill, and guidance on choosing a workflow.
 - **Materials:** [Open the course document and find LESSON 14](materials/Harness_Engineering_Complete_Materials.md).
@@ -140,7 +142,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Monorepo Team exercises](repositories/cd15315/Configure%20Claude%20Code%20for%20a%20Multi-Surface%20Monorepo%20Team).
 - **Finish when:** The validator accepts the configuration and you can explain which rules apply to each file surface.
 
-### Lesson 15 — Build a Multi-Shift Quality Monitoring System with Claude Orchestration
+### Lesson 14 — Build a Multi-Shift Quality Monitoring System with Claude Orchestration
 
 - **Focus:** Build scheduled monitoring with tiered state, a push-work-down pipeline, crash recovery, and forked scratchpads.
 - **Materials:** [Open the course document and find LESSON 15](materials/Harness_Engineering_Complete_Materials.md).
@@ -149,7 +151,7 @@ The upstream cd15315 project folder has a trailing space in its name, which Wind
 - **Code:** [Multi-Shift Monitoring exercises](repositories/cd15315/Build%20a%20Multi-Shift%20Quality%20Monitoring%20System%20with%20Claude%20Orchestration).
 - **Finish when:** Checks pass, state writes meet the exercise requirements, and interrupted work recovers as designed.
 
-### Lesson 16 — Project: Harness Engineering with Claude and Claude Code
+### Lesson 15 — Project: Harness Engineering with Claude and Claude Code
 
 - **Focus:** Run, verify, and defend the design of four working systems using evidence from your own runs.
 - **Materials:** [Open the course document and find LESSON 16](materials/Harness_Engineering_Complete_Materials.md).

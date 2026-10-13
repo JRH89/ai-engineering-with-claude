@@ -15,7 +15,9 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 
 ## Lessons
 
-### Lesson 1 — Introduction to Agent Evaluation and Observability with Claude
+> **Numbering:** Plan lessons start at 0; linked course materials retain the syllabus labels such as `LESSON 1`.
+
+### Lesson 0 — Introduction to Agent Evaluation and Observability with Claude
 
 - **Focus:** Review course outcomes, prerequisites, resources, and the systems you will build and assess.
 - **Materials:** [Open the course document and find LESSON 1](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -23,7 +25,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Evaluation and Observability repo](repositories/cd15552).
 - **Finish when:** You can describe the course sequence and distinguish evaluation from production observability.
 
-### Lesson 2 — Introduction to Structured Outputs
+### Lesson 1 — Introduction to Structured Outputs
 
 - **Focus:** Understand how schemas constrain model output shape, types, and allowed values so applications can consume results reliably.
 - **Materials:** [Open the course document and find LESSON 2](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -32,7 +34,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Structured Outputs classroom demo](../01-harness-engineering/repositories/cd14715/lesson-07-structured-outputs).
 - **Finish when:** Your proposed output is specific enough for downstream code to validate and use.
 
-### Lesson 3 — Implement Structured Outputs
+### Lesson 2 — Implement Structured Outputs
 
 - **Focus:** Define a Zod schema and enforce structured results in the Claude Agent SDK.
 - **Materials:** [Open the course document and find LESSON 3](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -41,7 +43,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Structured Outputs lesson](../01-harness-engineering/repositories/cd14715/lesson-07-structured-outputs).
 - **Finish when:** The exercise returns the expected fields and constraints, and you know how the code handles an invalid or exhausted result.
 
-### Lesson 4 — Build a Resilient Mortgage Document Extraction System
+### Lesson 3 — Build a Resilient Mortgage Document Extraction System
 
 - **Focus:** Design extraction that represents missing evidence honestly, classifies before extracting, and catches mathematical inconsistency.
 - **Materials:** [Open the course document and find LESSON 4](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -49,7 +51,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Mortgage Extraction project](repositories/cd15552/Build%20a%20Resilient%20Mortgage%20Document%20Extraction%20System).
 - **Finish when:** The scoped checks pass and the system preserves what the source said, omitted, or contradicted.
 
-### Lesson 5 — Agent Evaluation and Metrics
+### Lesson 4 — Agent Evaluation and Metrics
 
 - **Focus:** Evaluate task completion, response quality, tool use, and system metrics at response, step, or trajectory level.
 - **Materials:** [Open the course document and find LESSON 5](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -58,7 +60,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Evaluating Agents classroom lesson](../01-harness-engineering/repositories/cd14715/lesson-12-evaluating-agents).
 - **Finish when:** Your evaluation plan distinguishes task quality from runtime/operational health and names concrete measures.
 
-### Lesson 6 — Evaluate Agents Built with Claude Agent SDK
+### Lesson 5 — Evaluate Agents Built with Claude Agent SDK
 
 - **Focus:** Build automated evaluators using traces, test cases, schema checks, and repeatable scoring.
 - **Materials:** [Open the course document and find LESSON 6](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -67,7 +69,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Evaluating Agents classroom lesson](../01-harness-engineering/repositories/cd14715/lesson-12-evaluating-agents).
 - **Finish when:** The evaluator catches the designed failure and produces a result that can be compared across runs.
 
-### Lesson 7 — Build a Validated, Routed Insurance Policy Extraction Pipeline
+### Lesson 6 — Build a Validated, Routed Insurance Policy Extraction Pipeline
 
 - **Focus:** Handle fixable versus irrecoverable extraction errors, batch work against an SLA, add an independent reviewer, and route cases to humans deterministically.
 - **Materials:** [Open the course document and find LESSON 7](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -75,7 +77,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Insurance Pipeline project](repositories/cd15552/Build%20a%20Validated%2C%20Routed%20Insurance%20Policy%20Extraction%20Pipeline).
 - **Finish when:** The checks pass and each retry, escalation, approval, or review decision follows an explicit rule.
 
-### Lesson 8 — Investigate Supply Chain Risk with Multi-Source Synthesis
+### Lesson 7 — Investigate Supply Chain Risk with Multi-Source Synthesis
 
 - **Focus:** Synthesize disagreeing evidence sources while preserving provenance, escalating by explicit criteria, and surviving source failures.
 - **Materials:** [Open the course document and find LESSON 8](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).
@@ -83,7 +85,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Supply Chain Risk project](repositories/cd15552/Investigate%20Supply%20Chain%20Risk%20with%20Multi-Source%20Synthesis).
 - **Finish when:** The briefing attributes evidence, marks disagreement, follows escalation criteria, and still completes useful work when a source fails.
 
-### Lesson 9 — Project: Agent Evaluation and Observability with Claude
+### Lesson 8 — Project: Agent Evaluation and Observability with Claude
 
 - **Focus:** Operate three systems built in the course, deliberately test failure behavior, and defend design decisions with evidence; the syllabus specifies no new code.
 - **Materials:** [Open the course document and find LESSON 9](materials/Agent_Evaluation_and_Observability_Complete_Materials.md).

@@ -15,7 +15,9 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 
 ## Lessons
 
-### Lesson 1 — Introduction to Bounded Autonomy and Guardrails with Claude and Claude Code
+> **Numbering:** Plan lessons start at 0; linked course materials retain the syllabus labels such as `LESSON 1`.
+
+### Lesson 0 — Introduction to Bounded Autonomy and Guardrails with Claude and Claude Code
 
 - **Focus:** Review the course outcomes, prerequisites, resources, workspace, repositories, and API-key setup.
 - **Materials:** [Open the course document and find LESSON 1](materials/Bounded_Autonomy_and_Guardrails_Complete_Materials.md).
@@ -23,7 +25,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Bounded Autonomy repo](repositories/cd15827).
 - **Finish when:** You can distinguish a prompt guideline from a deterministic boundary enforced by the program.
 
-### Lesson 2 — Introduction to Multi-Agent Orchestration
+### Lesson 1 — Introduction to Multi-Agent Orchestration
 
 - **Focus:** Learn orchestrators, subagents, sequential and parallel work, producer-reviewer and competing-agent patterns, and state management.
 - **Materials:** [Open the course document and find LESSON 2](materials/Bounded_Autonomy_and_Guardrails_Complete_Materials.md).
@@ -32,7 +34,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Multi-agent orchestration classroom demo](../01-harness-engineering/repositories/cd14715/lesson-10-multi-agent-orchestration).
 - **Finish when:** You can justify an orchestration pattern and explain how state and partial failures are handled.
 
-### Lesson 3 — Orchestrate Multi-Agent Systems
+### Lesson 2 — Orchestrate Multi-Agent Systems
 
 - **Focus:** Use the Claude Agent SDK to coordinate specialized agents for a multi-step business workflow.
 - **Materials:** [Open the course document and find LESSON 3](materials/Bounded_Autonomy_and_Guardrails_Complete_Materials.md).
@@ -41,7 +43,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Multi-agent orchestration classroom demo](../01-harness-engineering/repositories/cd14715/lesson-10-multi-agent-orchestration) · [Bounded Autonomy exercises](repositories/cd15827).
 - **Finish when:** The workflow uses scoped specialists and produces a clear, coherent handoff or qualification result.
 
-### Lesson 4 — Build a Hub-and-Spoke Multi-Agent System
+### Lesson 3 — Build a Hub-and-Spoke Multi-Agent System
 
 - **Focus:** Build a manufacturing QC pipeline with scoped subagents, parallel execution, validated structured handoffs, and a bounded refinement loop.
 - **Materials:** [Open the course document and find LESSON 4](materials/Bounded_Autonomy_and_Guardrails_Complete_Materials.md).
@@ -49,7 +51,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Hub-and-Spoke project](repositories/cd15827/Build%20a%20Hub-and-Spoke%20Multi-Agent%20System).
 - **Finish when:** Checks pass, evidence is validated across agent boundaries, and refinement cannot loop without a bound.
 
-### Lesson 5 — Enforce Agent Compliance with Deterministic Hooks
+### Lesson 4 — Enforce Agent Compliance with Deterministic Hooks
 
 - **Focus:** Enforce banking-agent rules in code: require KYC before money movement, normalize tool output, and redirect risky transfers.
 - **Materials:** [Open the course document and find LESSON 5](materials/Bounded_Autonomy_and_Guardrails_Complete_Materials.md).
@@ -57,7 +59,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Deterministic Hooks project](repositories/cd15827/Enforce%20Agent%20Compliance%20with%20Deterministic%20Hooks).
 - **Finish when:** The required actions are blocked or redirected by hooks and the tests demonstrate the enforcement boundary.
 
-### Lesson 6 — Project: Enterprise Multi-Agent Code Review Orchestrator
+### Lesson 5 — Project: Enterprise Multi-Agent Code Review Orchestrator
 
 - **Focus:** Build an enterprise-oriented code review tool that routes review work across specialized agents and tools.
 - **Materials:** [Open the course document and find LESSON 6](materials/Bounded_Autonomy_and_Guardrails_Complete_Materials.md).
