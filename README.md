@@ -39,5 +39,5 @@ Vocareum is not required to read the materials or run the local code. Exercises 
 The upstream cd15315 repository contains a project folder with a trailing space in its name, which Windows cannot check out. The included source snapshot uses the `workspace/windows-compatible` version, which removes that trailing space. Some course files also have deeply nested paths. On Windows, clone this branch with long-path support enabled:
 
 ```powershell
-git clone -c core.longpaths=true --branch web-ui https://github.com/EsraaKamel11/ai-engineering-with-claude.git
+git clone -c core.longpaths=true --branch web-ui https://github.com/JRH89/ai-engineering-with-claude.git
 ```

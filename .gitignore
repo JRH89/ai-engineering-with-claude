@@ -1,11 +1,16 @@
 # Keep the workspace repository focused on the study guides and course materials.
 /*
 !/.gitignore
+!/.github/
+!/.github/workflows/
+!/.github/workflows/deploy-pages.yml
 !/README.md
 !/START_MARKDOWN_READER.md
 !/COURSE_PLANS.md
 !/course-plans/
 /course-plans/*
+!/course-plans/course_data.py
+!/course-plans/build_site.py
 !/course-plans/render_preview.py
 !/course-plans/preview.html
 !/course-plans/serve_workspace.py

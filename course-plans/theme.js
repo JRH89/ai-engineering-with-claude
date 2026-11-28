@@ -46,4 +46,34 @@
       applyTheme(event.matches ? "dark" : "light");
     }
   });
+
+  // Scroll the active lesson into view inside the course sidebar.
+  const activeSidebarItem = document.querySelector(".sidebar-nav a.is-active");
+  if (activeSidebarItem && typeof activeSidebarItem.scrollIntoView === "function") {
+    activeSidebarItem.scrollIntoView({ block: "nearest" });
+  }
+
+  // Keyboard shortcuts: Alt+Left / Alt+Right move between previous and next lessons.
+  document.addEventListener("keydown", (event) => {
+    if (!event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+      return;
+    }
+    const target = event.target;
+    if (target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) {
+      return;
+    }
+    if (event.key === "ArrowLeft") {
+      const prev = document.querySelector("[data-prev-lesson]");
+      if (prev && prev.href) {
+        event.preventDefault();
+        window.location.href = prev.href;
+      }
+    } else if (event.key === "ArrowRight") {
+      const next = document.querySelector("[data-next-lesson]");
+      if (next && next.href) {
+        event.preventDefault();
+        window.location.href = next.href;
+      }
+    }
+  });
 })();
