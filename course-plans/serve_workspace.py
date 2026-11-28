@@ -213,7 +213,9 @@ class WorkspaceHandler(SimpleHTTPRequestHandler):
         cards = []
         total_lessons = sum(len(c.lessons) for c in courses)
         for course in courses:
-            first_lesson_url = course.lessons[0].url if course.lessons else course.url
+            first_lesson = course.lessons[0] if course.lessons else None
+            first_lesson_url = first_lesson.url if first_lesson else course.url
+            start_label = f"Start Lesson {first_lesson.number}" if first_lesson else "Start Course"
             lesson_links = "".join(
                 f'<li><a href="{html.escape(lesson.url, quote=True)}">'
                 f'Lesson {lesson.number} &mdash; {html.escape(lesson.title)}</a></li>'
@@ -226,7 +228,7 @@ class WorkspaceHandler(SimpleHTTPRequestHandler):
                 f'<h2><a href="{html.escape(course.url, quote=True)}">{html.escape(course.title)}</a></h2>'
                 f'<p class="course-card-summary">{html.escape(course.summary)}</p>'
                 '<div class="course-card-actions">'
-                f'<a class="btn btn-primary" href="{html.escape(first_lesson_url, quote=True)}">Start Lesson 0 &rarr;</a>'
+                f'<a class="btn btn-primary" href="{html.escape(first_lesson_url, quote=True)}">{start_label} &rarr;</a>'
                 f'<a class="btn" href="{html.escape(course.url, quote=True)}">Course Overview</a>'
                 '</div>'
                 '<details class="course-card-lessons">'
@@ -430,7 +432,7 @@ class WorkspaceHandler(SimpleHTTPRequestHandler):
             '<div class="breadcrumb">'
             '<a href="/">All Courses</a> <span>/</span> '
             f'<a href="{html.escape(course.url, quote=True)}">{html.escape(course.short_title)}</a> <span>/</span> '
-            f'<span>Lesson {lesson.number} of {len(course.lessons) - 1}</span>'
+            f'<span>Lesson {lesson.number} of {len(course.lessons)}</span>'
             '</div>'
             f'{top_pager}'
             '<article class="doc-card">'
@@ -439,7 +441,6 @@ class WorkspaceHandler(SimpleHTTPRequestHandler):
             '<h2>Lesson Guide &amp; Resources</h2>'
             f'<ul class="lesson-plan-list">{"".join(plan_items)}</ul>'
             f'<p style="margin:12px 0 0; font-size:13px; color:var(--muted);">'
-            f'Materials below are extracted from <code>LESSON {lesson.materials_lesson_number}</code> &middot; '
             f'<a href="{html.escape(course.materials_url, quote=True)}">Open full course materials</a></p>'
             '</section>'
             f'<section class="lesson-materials">{materials_html}</section>'

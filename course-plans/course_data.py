@@ -174,7 +174,7 @@ def parse_course(spec: dict[str, object], workspace_root: Path = WORKSPACE_ROOT)
         body = "\n".join(current_body).strip()
         fields = _parse_lesson_fields(body)
         materials_match = _MATERIALS_LESSON_RE.search(fields.get("Materials", ""))
-        materials_num = int(materials_match.group(1)) if materials_match else current_num + 1
+        materials_num = int(materials_match.group(1)) if materials_match else current_num
         lessons.append(
             LessonInfo(
                 course_slug=str(spec["slug"]),
@@ -260,7 +260,8 @@ def extract_lesson_materials(materials_path: Path, materials_lesson_number: int)
 
     if start_idx is None:
         return None
-    return "\n".join(lines[start_idx:end_idx]).strip()
+    # Drop the leading '## LESSON N: ...' heading since the page header already displays it.
+    return "\n".join(lines[start_idx + 1 : end_idx]).strip()
 
 
 def rewrite_links_to_root(html_content: str, source_path: Path, workspace_root: Path = WORKSPACE_ROOT) -> str:

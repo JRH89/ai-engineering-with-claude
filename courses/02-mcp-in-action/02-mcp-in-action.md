@@ -15,9 +15,8 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 
 ## Lessons
 
-> **Numbering:** Plan lessons start at 0; linked course materials retain the syllabus labels such as `LESSON 1`.
 
-### Lesson 0 — Introduction to MCP in Action
+### Lesson 1 — Introduction to MCP in Action
 
 - **Focus:** Review the course outcomes, prerequisites, repositories, workspace, and API access.
 - **Materials:** [Open the course document and find LESSON 1](materials/MCP_In_Action_Complete_Materials.md).
@@ -26,7 +25,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [cd15828 exercises](repositories/cd15828) · [cd14712 demos](repositories/cd14712).
 - **Finish when:** You know where to find the lesson videos, exercise starters, and project workspace.
 
-### Lesson 1 — MCP Fundamentals
+### Lesson 2 — MCP Fundamentals
 
 - **Focus:** Understand the integration problem MCP solves, its core concepts, and common uses.
 - **Materials:** [Open the course document and find LESSON 2](materials/MCP_In_Action_Complete_Materials.md).
@@ -35,7 +34,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Workflow Analysis exercises](repositories/cd14712/Exercise-Workflow_Analysis).
 - **Finish when:** You can explain why MCP is useful and identify the pieces involved in the walkthrough.
 
-### Lesson 2 — MCP Architecture & Roles
+### Lesson 3 — MCP Architecture & Roles
 
 - **Focus:** Learn host, client, and server roles, JSON-RPC communication, transports, and the lifecycle of an MCP interaction.
 - **Materials:** [Open the course document and find LESSON 3](materials/MCP_In_Action_Complete_Materials.md).
@@ -44,7 +43,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [MCP Architecture exercises](repositories/cd14712/Exercise-MCP-Architecture).
 - **Finish when:** Your diagram distinguishes host/client/server and shows how a request reaches a server and returns.
 
-### Lesson 3 — MCP Server Features
+### Lesson 4 — MCP Server Features
 
 - **Focus:** Distinguish server tools, resources, and prompts and how each enables a model or agent workflow.
 - **Materials:** [Open the course document and find LESSON 4](materials/MCP_In_Action_Complete_Materials.md).
@@ -53,7 +52,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Calculator Server exercises](repositories/cd14712/Exercises-Calculator-Server).
 - **Finish when:** You can choose the right server feature for a concrete need and explain the choice.
 
-### Lesson 4 — MCP Client Features
+### Lesson 5 — MCP Client Features
 
 - **Focus:** Learn roots, sampling, and elicitation and how clients use them to scope access or coordinate interactions.
 - **Materials:** [Open the course document and find LESSON 5](materials/MCP_In_Action_Complete_Materials.md).
@@ -62,7 +61,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [cd14712 demos and exercises](repositories/cd14712).
 - **Finish when:** You can explain the difference between roots, sampling, and elicitation and identify a practical use for each.
 
-### Lesson 5 — Building MCP Servers
+### Lesson 6 — Building MCP Servers
 
 - **Focus:** Build a FastMCP calculator server that provides tools, mathematical constants as resources, and calculation prompts.
 - **Materials:** [Open the course document and find LESSON 6](materials/MCP_In_Action_Complete_Materials.md).
@@ -70,7 +69,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Calculator Server exercises](repositories/cd14712/Exercises-Calculator-Server).
 - **Finish when:** The server exposes the intended capabilities and its documented checks pass.
 
-### Lesson 6 — Integrating MCP Servers
+### Lesson 7 — Integrating MCP Servers
 
 - **Focus:** Connect Claude Agent SDK agents to MCP servers for tasks such as code analysis and structured retrieval.
 - **Materials:** [Open the course document and find LESSON 7](materials/MCP_In_Action_Complete_Materials.md).
@@ -79,7 +78,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [MCP Agent exercises](repositories/cd14712/Exercise-mcp-agent).
 - **Finish when:** The agent reaches the server and you can explain how its tools became available to the agent.
 
-### Lesson 7 — Build an Inventory Agent with MCP Tools
+### Lesson 8 — Build an Inventory Agent with MCP Tools
 
 - **Focus:** Build a production-minded inventory agent with structured tool results, differentiated descriptions, tool-choice policy, and a built-in-vs-custom selection framework.
 - **Materials:** [Open the course document and find LESSON 8](materials/MCP_In_Action_Complete_Materials.md).
@@ -88,7 +87,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Inventory Agent project](repositories/cd15828/Build%20an%20Inventory%20Agent%20with%20MCP%20Tools).
 - **Finish when:** The scoped checks pass and the agent can distinguish retry, stop, and escalation outcomes.
 
-### Lesson 8 — Introduction to Custom Tools in Claude Agent SDK
+### Lesson 9 — Introduction to Custom Tools in Claude Agent SDK
 
 - **Focus:** Learn how custom tools give agents access to private data, APIs, and domain-specific actions.
 - **Materials:** [Open the course document and find LESSON 9](materials/MCP_In_Action_Complete_Materials.md).
@@ -97,7 +96,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Custom tools classroom lesson](../01-harness-engineering/repositories/cd14715/lesson-06-custom-tools).
 - **Finish when:** You can describe how the tool is registered and what its input and output contract should guarantee.
 
-### Lesson 9 — Implementing Custom Tools in Claude Agent SDK
+### Lesson 10 — Implementing Custom Tools in Claude Agent SDK
 
 - **Focus:** Create, integrate, and test custom tools for real-world tasks.
 - **Materials:** [Open the course document and find LESSON 10](materials/MCP_In_Action_Complete_Materials.md).
@@ -106,7 +105,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [Custom tools classroom lesson](../01-harness-engineering/repositories/cd14715/lesson-06-custom-tools).
 - **Finish when:** The tool is connected to the agent, validates inputs, and passes the exercise's documented checks.
 
-### Lesson 10 — Implement MCP Governance with Scoped Config and an Audited Agent Loop
+### Lesson 11 — Implement MCP Governance with Scoped Config and an Audited Agent Loop
 
 - **Focus:** Govern MCP configuration and tools, prevent secret leaks in CI, and audit every tool call.
 - **Materials:** [Open the course document and find LESSON 11](materials/MCP_In_Action_Complete_Materials.md).
@@ -114,7 +113,7 @@ The cd14715 classroom lessons are shared with Course 1, so they live once in tha
 - **Code:** [MCP Governance project](repositories/cd15828/Implement%20MCP%20Governance%20with%20Scoped%20Config%20and%20an%20Audited%20Agent%20Loop).
 - **Finish when:** Checks pass, the secret gate catches unsafe literals, and each tool run leaves an audit entry.
 
-### Lesson 11 — Project: PriceScout: Agentic Analyst
+### Lesson 12 — Project: PriceScout: Agentic Analyst
 
 - **Focus:** Build PriceScout, an agent that uses custom scraper and database servers to investigate competitor pricing.
 - **Materials:** [Open the course document and find LESSON 12](materials/MCP_In_Action_Complete_Materials.md).

@@ -267,7 +267,9 @@ class StaticSiteBuilder:
         total_lessons = sum(len(c.lessons) for c in self.courses)
         cards = []
         for course in self.courses:
-            first_href = self._lesson_href(course.lessons[0]) if course.lessons else self._course_href(course)
+            first_lesson = course.lessons[0] if course.lessons else None
+            first_href = self._lesson_href(first_lesson) if first_lesson else self._course_href(course)
+            start_label = f"Start Lesson {first_lesson.number}" if first_lesson else "Start Course"
             lesson_links = "".join(
                 f'<li><a href="{html.escape(self._lesson_href(lesson), quote=True)}">'
                 f'Lesson {lesson.number} &mdash; {html.escape(lesson.title)}</a></li>'
@@ -280,7 +282,7 @@ class StaticSiteBuilder:
                 f'<h2><a href="{html.escape(self._course_href(course), quote=True)}">{html.escape(course.title)}</a></h2>'
                 f'<p class="course-card-summary">{html.escape(course.summary)}</p>'
                 '<div class="course-card-actions">'
-                f'<a class="btn btn-primary" href="{html.escape(first_href, quote=True)}">Start Lesson 0 &rarr;</a>'
+                f'<a class="btn btn-primary" href="{html.escape(first_href, quote=True)}">{start_label} &rarr;</a>'
                 f'<a class="btn" href="{html.escape(self._course_href(course), quote=True)}">Course Overview</a>'
                 '</div>'
                 '<details class="course-card-lessons">'
@@ -433,7 +435,7 @@ class StaticSiteBuilder:
             '<div class="breadcrumb">'
             f'<a href="{html.escape(self._site_href("/"), quote=True)}">All Courses</a> <span>/</span> '
             f'<a href="{html.escape(self._course_href(course), quote=True)}">{html.escape(course.short_title)}</a> <span>/</span> '
-            f'<span>Lesson {lesson.number} of {len(course.lessons) - 1}</span>'
+            f'<span>Lesson {lesson.number} of {len(course.lessons)}</span>'
             '</div>'
             f'{top_pager}'
             '<article class="doc-card">'
@@ -442,7 +444,6 @@ class StaticSiteBuilder:
             '<h2>Lesson Guide &amp; Resources</h2>'
             f'<ul class="lesson-plan-list">{"".join(plan_items)}</ul>'
             f'<p style="margin:12px 0 0; font-size:13px; color:var(--muted);">'
-            f'Materials below are extracted from <code>LESSON {lesson.materials_lesson_number}</code> &middot; '
             f'<a href="{html.escape(materials_gh, quote=True)}" target="_blank" rel="noopener noreferrer">Open full course materials on GitHub</a></p>'
             '</section>'
             f'<section class="lesson-materials">{materials_html}</section>'
